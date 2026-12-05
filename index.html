@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; connect-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>TIMELESS TCO | Carteras, Bolsos y Mochilas</title>
+  <meta name="description" content="Colección atemporal de carteras, bolsos y mochilas. Compra asistida y envíos a todo Chile.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:site_name" content="TIMELESS TCO">
+  <meta property="og:title" content="TIMELESS TCO | Vista de desarrollo">
+  <meta property="og:description" content="Catálogo ficticio para pruebas. No disponible para compras.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231A1918'/%3E%3Ctext x='32' y='42' font-family='Georgia, serif' font-size='28' fill='%23C89D66' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/store.css">
+</head>
+<body>
+
+  <div class="announcement-bar" id="env-banner">
+    Entorno de Desarrollo Aislado · TIMELESS TCO · Estudio de diseño
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="TIMELESS TCO Inicio">
+        TIMELESS <span>TCO</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Categorías principales">
+        <button type="button" class="nav-link active" data-category="all" aria-pressed="true">Todo</button>
+        <button type="button" class="nav-link" data-category="cat-carteras" aria-pressed="false">Carteras</button>
+        <button type="button" class="nav-link" data-category="cat-bolsos" aria-pressed="false">Bolsos</button>
+        <button type="button" class="nav-link" data-category="cat-mochilas" aria-pressed="false">Mochilas</button>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="cart-toggle" class="cart-btn" aria-label="Abrir bolsa de consulta" aria-expanded="false" aria-controls="cart-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span id="cart-count" class="cart-badge">0</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" aria-label="Categorías móviles">
+      <button type="button" class="nav-link active" data-category="all" aria-pressed="true">Todo</button>
+      <button type="button" class="nav-link" data-category="cat-carteras" aria-pressed="false">Carteras</button>
+      <button type="button" class="nav-link" data-category="cat-bolsos" aria-pressed="false">Bolsos</button>
+      <button type="button" class="nav-link" data-category="cat-mochilas" aria-pressed="false">Mochilas</button>
+    </nav>
+  </header>
+
+  <section class="hero-section" id="top">
+    <div class="container hero-content">
+      <div class="hero-editorial">
+        <div class="hero-copy">
+          <p class="hero-eyebrow">TIMELESS TCO · Colección 2026</p>
+          <h1 class="hero-title">Detalles que reflejan tu esencia</h1>
+          <p class="hero-subtitle">Carteras, bolsos y mochilas para acompañar cada momento con estilo y comodidad.</p>
+          <a class="btn-primary hero-cta" href="#catalogo">Explorar colección <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 400 270" width="400" height="270" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="218" cy="137" r="112" fill="#E7D9C7"/>
+            <path d="M40 247H360" stroke="#BAA58B"/>
+            <path d="M120 120H276L300 235H96Z" fill="#A77C54" stroke="#775333" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M160 123V91C160 40 236 40 236 91V123" stroke="#775333" stroke-width="12" stroke-linecap="round"/>
+            <path d="M160 123V91C160 40 236 40 236 91V123" stroke="#C6A17B" stroke-width="7" stroke-linecap="round"/>
+            <path d="M123 143L112 219H284L270 143" stroke="#C6A17B" stroke-width="1.5"/>
+            <rect x="188" y="147" width="20" height="10" rx="2" fill="#D6B77D"/>
+          </svg>
+          <span>ESTUDIO EDITORIAL · ILUSTRACIÓN</span>
+        </div>
+      </div>
+      <div class="collection-band" aria-label="Explorar por categoría">
+        <button type="button" class="nav-link collection-link" data-category="cat-carteras" aria-pressed="false"><span>Carteras</span><span aria-hidden="true">↗</span></button>
+        <button type="button" class="nav-link collection-link" data-category="cat-bolsos" aria-pressed="false"><span>Bolsos</span><span aria-hidden="true">↗</span></button>
+        <button type="button" class="nav-link collection-link" data-category="cat-mochilas" aria-pressed="false"><span>Mochilas</span><span aria-hidden="true">↗</span></button>
+      </div>
+    </div>
+  </section>
+
+  <main class="container main-catalog" id="catalogo">
+    <div class="toolbar">
+      <div class="search-box">
+        <input type="search" id="search-input" placeholder="Buscar modelo o SKU..." aria-label="Buscar productos">
+      </div>
+      <div class="sort-box">
+        <select id="sort-select" aria-label="Ordenar productos">
+          <option value="featured">Destacados</option>
+          <option value="offers-first">Ofertas primero</option>
+          <option value="available-first">Disponibles primero</option>
+          <option value="price-asc">Precio: menor a mayor</option>
+          <option value="price-desc">Precio: mayor a menor</option>
+          <option value="name-asc">Nombre: A a Z</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="status-banner" class="status-banner hidden" role="alert"></div>
+
+    <section id="product-grid" class="product-grid" aria-live="polite"></section>
+
+    <div id="empty-state" class="empty-state hidden">
+      <p class="empty-state-text">No se encontraron productos con los filtros seleccionados.</p>
+      <button type="button" id="reset-filters-btn" class="btn-outline">Limpiar filtros</button>
+    </div>
+  </main>
+
+  <!-- Modal de detalle de producto -->
+  <div id="product-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card" tabindex="-1">
+      <button type="button" id="modal-close" class="modal-close" aria-label="Cerrar detalle">&times;</button>
+      <div class="detail-layout">
+        <div>
+          <div class="image-frame">
+            <img id="modal-main-img" alt="">
+          </div>
+          <div id="modal-thumbs" class="thumb-strip"></div>
+        </div>
+        <div class="detail-info">
+          <div class="detail-meta-row">
+            <span id="modal-category" class="detail-category"></span>
+            <div class="detail-sku-group">
+              <span id="modal-sku" class="card-sku"></span>
+              <button type="button" id="copy-sku-btn" class="copy-sku-btn">Copiar SKU</button>
+              <span id="copy-sku-status" class="copy-sku-status" role="status"></span>
+            </div>
+          </div>
+          <h2 id="modal-title" class="detail-title"></h2>
+          <div class="price-row">
+            <span id="modal-price" class="price-current detail-price"></span>
+            <span id="modal-old-price" class="price-old hidden"></span>
+          </div>
+          <p id="modal-desc" class="detail-desc"></p>
+          <p class="detail-stock-line">Disponibilidad: <strong id="modal-stock"></strong></p>
+          <button type="button" id="modal-add-btn" class="btn-primary detail-cta">Agregar al carrito</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal informativo para textos legales -->
+  <div id="legal-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="legal-modal-title">
+    <div class="modal-card legal-card" tabindex="-1">
+      <button type="button" id="legal-modal-close" class="modal-close" aria-label="Cerrar información legal">&times;</button>
+      <h2 id="legal-modal-title" class="detail-title"></h2>
+      <p id="legal-modal-body" class="detail-desc"></p>
+    </div>
+  </div>
+
+  <!-- Drawer lateral del Carrito / Vista previa WhatsApp -->
+  <aside id="cart-drawer" class="drawer-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+    <div class="drawer-panel" tabindex="-1">
+      <div class="drawer-header">
+        <h2 id="drawer-title">Tu Selección</h2>
+        <div class="drawer-header-actions">
+          <button type="button" id="clear-cart-btn" class="clear-cart-btn hidden">Vaciar</button>
+          <button type="button" id="cart-close" class="modal-close" aria-label="Cerrar bolsa">&times;</button>
+        </div>
+      </div>
+
+      <div id="undo-banner" class="undo-banner hidden" role="status">
+        <span id="undo-message">Selección vaciada.</span>
+        <button type="button" id="undo-cart-btn" class="undo-btn">Deshacer</button>
+      </div>
+      
+      <div id="cart-items" class="drawer-body"></div>
+
+      <div class="drawer-footer">
+        <div class="subtotal-row">
+          <span>Subtotal referencial</span>
+          <strong id="cart-subtotal">$0</strong>
+        </div>
+        <p class="disclaimer-text">
+          El pedido se envía para confirmación por WhatsApp. No se realiza un cobro ni se reserva inventario automáticamente.
+        </p>
+        <div id="dev-whatsapp-notice" class="dev-notice hidden">
+          Modo desarrollo: envío externo a WhatsApp bloqueado.
+        </div>
+        <button type="button" id="whatsapp-checkout" class="btn-whatsapp" disabled>
+          Enviar pedido por WhatsApp
+        </button>
+        <pre id="whatsapp-preview-box" class="whatsapp-preview hidden"></pre>
+      </div>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand-logo footer-logo">TIMELESS <span>TCO</span></div>
+        <p class="footer-desc">Carteras, bolsos y accesorios seleccionados en Chile.</p>
+      </div>
+      <div>
+        <h3>Colección</h3>
+        <ul class="footer-links">
+          <li><button type="button" class="footer-link-btn" data-footer-cat="cat-carteras">Carteras</button></li>
+          <li><button type="button" class="footer-link-btn" data-footer-cat="cat-bolsos">Bolsos</button></li>
+          <li><button type="button" class="footer-link-btn" data-footer-cat="cat-mochilas">Mochilas</button></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Información Legal</h3>
+        <ul class="footer-links">
+          <li><button type="button" class="footer-link-btn" data-legal-doc="terminos">Términos y Condiciones</button></li>
+          <li><button type="button" class="footer-link-btn" data-legal-doc="privacidad">Política de Privacidad</button></li>
+          <li><button type="button" class="footer-link-btn" data-legal-doc="envios">Políticas de Despacho y Cambios</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 TIMELESS TCO. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <div class="floating-actions">
+    <button type="button" id="floating-cart-btn" class="floating-cart-btn hidden" aria-controls="cart-drawer">
+      Ver mi carrito · <span id="floating-cart-count">0</span>
+    </button>
+    <button type="button" id="scroll-top-btn" class="scroll-top-btn hidden" aria-label="Volver arriba al catálogo">↑ Arriba</button>
+  </div>
+
+  <script type="module" src="js/store.js"></script>
+</body>
+</html>
+
